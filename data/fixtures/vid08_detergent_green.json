@@ -1,0 +1,38 @@
+{
+  "video_id": "vid08_detergent_green",
+  "name": "PureWash detergent",
+  "duration": 22,
+  "labels": [
+    "washing machine",
+    "clothes"
+  ],
+  "transcript": [
+    {
+      "text": "Tough on stains, gentle on clothes.",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "text": "Our eco-friendly formula saves the planet with every wash.",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "PureWash. Clean you can trust.",
+      "start": 14,
+      "end": 20
+    }
+  ],
+  "ocr": [
+    {
+      "text": "Eco-friendly formula",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "PureWash",
+      "start": 15,
+      "end": 20
+    }
+  ]
+}

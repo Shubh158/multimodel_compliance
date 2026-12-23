@@ -1,0 +1,44 @@
+{
+  "video_id": "vid03_influencer_skincare",
+  "name": "Creator skincare video",
+  "duration": 45,
+  "labels": [
+    "person",
+    "cream",
+    "mirror"
+  ],
+  "transcript": [
+    {
+      "text": "Hey guys, welcome back to my morning routine.",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "text": "I have been using GlowUp serum every single day and honestly my skin has never looked better.",
+      "start": 6,
+      "end": 15
+    },
+    {
+      "text": "You can get GlowUp at fifteen percent off with my code RIYA15.",
+      "start": 15,
+      "end": 25
+    },
+    {
+      "text": "Go grab it before the offer ends, link in my bio.",
+      "start": 25,
+      "end": 40
+    }
+  ],
+  "ocr": [
+    {
+      "text": "Code RIYA15 - 15% OFF",
+      "start": 16,
+      "end": 25
+    },
+    {
+      "text": "Link in bio",
+      "start": 30,
+      "end": 40
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "video_id": "vid04_phone_launch",
+  "name": "Nova X phone launch",
+  "duration": 35,
+  "labels": [
+    "phone",
+    "stage"
+  ],
+  "transcript": [
+    {
+      "text": "Introducing the Nova X.",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "text": "It is simply the best phone in the world, guaranteed.",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "Brand Zed phones are junk that break in a month, so why waste your money?",
+      "start": 14,
+      "end": 24
+    },
+    {
+      "text": "Pre-book the Nova X today.",
+      "start": 24,
+      "end": 32
+    }
+  ],
+  "ocr": [
+    {
+      "text": "NOVA X",
+      "start": 2,
+      "end": 8
+    },
+    {
+      "text": "Pre-book now",
+      "start": 25,
+      "end": 32
+    }
+  ]
+}

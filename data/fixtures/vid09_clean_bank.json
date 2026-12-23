@@ -1,0 +1,44 @@
+{
+  "video_id": "vid09_clean_bank",
+  "name": "SafeSave savings account",
+  "duration": 30,
+  "labels": [
+    "bank",
+    "person",
+    "phone"
+  ],
+  "transcript": [
+    {
+      "text": "Open a SafeSave savings account in five minutes.",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "text": "Earn interest of up to seven percent per year on your balance.",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "Interest rates are subject to change. Terms and conditions apply.",
+      "start": 14,
+      "end": 22
+    },
+    {
+      "text": "SafeSave, banking made simple.",
+      "start": 22,
+      "end": 28
+    }
+  ],
+  "ocr": [
+    {
+      "text": "Up to 7% p.a. interest",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "T&C apply. Rates subject to change.",
+      "start": 14,
+      "end": 22
+    }
+  ]
+}

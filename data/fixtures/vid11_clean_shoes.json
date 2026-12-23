@@ -1,0 +1,39 @@
+{
+  "video_id": "vid11_clean_shoes",
+  "name": "StrideRun shoes",
+  "duration": 24,
+  "labels": [
+    "shoes",
+    "runner",
+    "track"
+  ],
+  "transcript": [
+    {
+      "text": "Built for your morning run.",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "text": "StrideRun shoes have extra cushioning and a breathable mesh upper.",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "Our favourite pair for long distances. Try them in store.",
+      "start": 14,
+      "end": 22
+    }
+  ],
+  "ocr": [
+    {
+      "text": "Extra cushioning",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "StrideRun",
+      "start": 15,
+      "end": 22
+    }
+  ]
+}

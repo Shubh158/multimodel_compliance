@@ -1,0 +1,40 @@
+{
+  "video_id": "vid07_maps_driving",
+  "name": "RouteEasy maps app",
+  "duration": 26,
+  "labels": [
+    "car",
+    "driver",
+    "phone",
+    "road"
+  ],
+  "transcript": [
+    {
+      "text": "Running late for work?",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "text": "Just type your destination into RouteEasy while you drive, it only takes a second.",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "RouteEasy, the smarter way to commute.",
+      "start": 14,
+      "end": 22
+    }
+  ],
+  "ocr": [
+    {
+      "text": "Type while you drive",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "RouteEasy",
+      "start": 15,
+      "end": 22
+    }
+  ]
+}

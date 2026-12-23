@@ -1,0 +1,44 @@
+{
+  "video_id": "vid10_clean_sponsored",
+  "name": "Creator sponsored cooking video",
+  "duration": 40,
+  "labels": [
+    "kitchen",
+    "person",
+    "pan"
+  ],
+  "transcript": [
+    {
+      "text": "This video is sponsored by FreshKart.",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "text": "Today we are making a quick paneer wrap with ingredients delivered in twenty minutes.",
+      "start": 6,
+      "end": 16
+    },
+    {
+      "text": "Heat the pan, add the paneer, and season to taste.",
+      "start": 16,
+      "end": 30
+    },
+    {
+      "text": "Thanks to FreshKart for supporting this video.",
+      "start": 30,
+      "end": 38
+    }
+  ],
+  "ocr": [
+    {
+      "text": "Paid partnership with FreshKart",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "text": "Delivered in 20 minutes",
+      "start": 10,
+      "end": 16
+    }
+  ]
+}

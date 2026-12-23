@@ -1,0 +1,28 @@
+{
+  "accountId": "00000000-0000-0000-0000-000000000000",
+  "id": "a1b2c3d4e5",
+  "name": "sample-ad.mp4",
+  "state": "Processed",
+  "durationInSeconds": 21,
+  "videos": [
+    {
+      "id": "a1b2c3d4e5",
+      "state": "Processed",
+      "insights": {
+        "transcript": [
+          {"id": 1, "text": "Introducing the Nova X.", "confidence": 0.93,
+           "instances": [{"start": "0:00:00.12", "end": "0:00:02.4"}]},
+          {"id": 2, "text": "It is simply the best phone in the world, guaranteed.", "confidence": 0.9,
+           "instances": [{"start": "0:00:03.1", "end": "0:00:07.88"}]}
+        ],
+        "ocr": [
+          {"id": 1, "text": "NOVA X", "confidence": 0.98,
+           "instances": [{"start": "0:00:00", "end": "0:00:04"}, {"start": "0:00:15.5", "end": "0:00:20"}]},
+          {"id": 2, "text": "Pre-book now", "confidence": 0.97,
+           "instances": [{"start": "0:00:16", "end": "0:00:21"}]}
+        ],
+        "labels": [{"id": 1, "name": "phone"}, {"id": 2, "name": "stage"}]
+      }
+    }
+  ]
+}

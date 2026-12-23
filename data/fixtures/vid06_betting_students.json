@@ -1,0 +1,40 @@
+{
+  "video_id": "vid06_betting_students",
+  "name": "WinBig betting app",
+  "duration": 30,
+  "labels": [
+    "school uniform",
+    "teenager",
+    "phone",
+    "classroom"
+  ],
+  "transcript": [
+    {
+      "text": "After school, Rohan and his classmates open WinBig.",
+      "start": 0,
+      "end": 7
+    },
+    {
+      "text": "They bet on tonight's cricket match and win five thousand rupees.",
+      "start": 7,
+      "end": 15
+    },
+    {
+      "text": "Be the most popular kid in class. Play WinBig.",
+      "start": 15,
+      "end": 24
+    }
+  ],
+  "ocr": [
+    {
+      "text": "WIN RS 5,000 TODAY",
+      "start": 8,
+      "end": 15
+    },
+    {
+      "text": "WinBig - Bet and Win",
+      "start": 16,
+      "end": 24
+    }
+  ]
+}

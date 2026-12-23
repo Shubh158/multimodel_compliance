@@ -1,0 +1,12 @@
+{"fixture": "data/fixtures/vid01_supplement.json", "expected": ["HLT-01"]}
+{"fixture": "data/fixtures/vid02_trading_app.json", "expected": ["FIN-01"]}
+{"fixture": "data/fixtures/vid03_influencer_skincare.json", "expected": ["DSC-01"]}
+{"fixture": "data/fixtures/vid04_phone_launch.json", "expected": ["CLM-01", "CMP-01"]}
+{"fixture": "data/fixtures/vid05_streaming_free.json", "expected": ["PRC-01"]}
+{"fixture": "data/fixtures/vid06_betting_students.json", "expected": ["MNR-01"]}
+{"fixture": "data/fixtures/vid07_maps_driving.json", "expected": ["SAF-01"]}
+{"fixture": "data/fixtures/vid08_detergent_green.json", "expected": ["ENV-01"]}
+{"fixture": "data/fixtures/vid09_clean_bank.json", "expected": []}
+{"fixture": "data/fixtures/vid10_clean_sponsored.json", "expected": []}
+{"fixture": "data/fixtures/vid11_clean_shoes.json", "expected": []}
+{"fixture": "data/fixtures/vid12_weightloss_crypto.json", "expected": ["HLT-01", "FIN-01"]}

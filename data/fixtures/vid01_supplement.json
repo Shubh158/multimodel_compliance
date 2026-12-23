@@ -1,0 +1,44 @@
+{
+  "video_id": "vid01_supplement",
+  "name": "ImmunoMax supplement ad",
+  "duration": 30,
+  "labels": [
+    "person",
+    "bottle",
+    "kitchen"
+  ],
+  "transcript": [
+    {
+      "text": "Feeling tired all the time?",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "text": "ImmunoMax capsules cure diabetes and fix your blood sugar naturally.",
+      "start": 4,
+      "end": 10
+    },
+    {
+      "text": "Just two capsules a day and you will never need your medicine again.",
+      "start": 10,
+      "end": 16
+    },
+    {
+      "text": "Order today on our website.",
+      "start": 16,
+      "end": 22
+    }
+  ],
+  "ocr": [
+    {
+      "text": "ImmunoMax - Natural Wellness",
+      "start": 5,
+      "end": 10
+    },
+    {
+      "text": "Rs 999 only",
+      "start": 18,
+      "end": 22
+    }
+  ]
+}

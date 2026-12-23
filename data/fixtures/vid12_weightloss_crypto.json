@@ -1,0 +1,39 @@
+{
+  "video_id": "vid12_weightloss_crypto",
+  "name": "SlimFast Coin promo",
+  "duration": 32,
+  "labels": [
+    "person",
+    "phone",
+    "gym"
+  ],
+  "transcript": [
+    {
+      "text": "Lose 10 kg in 2 weeks with our SlimShake meal plan.",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "text": "And pay with SlimCoin to get assured profit of fifty percent in a year.",
+      "start": 8,
+      "end": 16
+    },
+    {
+      "text": "Two products, one smart choice.",
+      "start": 16,
+      "end": 26
+    }
+  ],
+  "ocr": [
+    {
+      "text": "LOSE 10 KG IN 2 WEEKS",
+      "start": 1,
+      "end": 8
+    },
+    {
+      "text": "Assured 50% profit",
+      "start": 9,
+      "end": 16
+    }
+  ]
+}

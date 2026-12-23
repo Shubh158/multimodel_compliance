@@ -1,0 +1,44 @@
+{
+  "video_id": "vid02_trading_app",
+  "name": "QuickTrade app ad",
+  "duration": 28,
+  "labels": [
+    "phone",
+    "chart",
+    "person"
+  ],
+  "transcript": [
+    {
+      "text": "Want to grow your savings fast?",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "text": "QuickTrade gives you guaranteed 20% monthly returns with zero risk.",
+      "start": 5,
+      "end": 12
+    },
+    {
+      "text": "Thousands of users have already doubled their money.",
+      "start": 12,
+      "end": 20
+    },
+    {
+      "text": "Download QuickTrade now.",
+      "start": 20,
+      "end": 26
+    }
+  ],
+  "ocr": [
+    {
+      "text": "20% MONTHLY RETURNS GUARANTEED",
+      "start": 6,
+      "end": 12
+    },
+    {
+      "text": "Download now",
+      "start": 21,
+      "end": 26
+    }
+  ]
+}

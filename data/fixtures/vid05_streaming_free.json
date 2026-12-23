@@ -1,0 +1,39 @@
+{
+  "video_id": "vid05_streaming_free",
+  "name": "StreamBox free offer",
+  "duration": 25,
+  "labels": [
+    "tv",
+    "sofa",
+    "family"
+  ],
+  "transcript": [
+    {
+      "text": "Movies, sports and shows for the whole family.",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "text": "Get the StreamBox device absolutely free today.",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "Just visit any StreamBox store.",
+      "start": 14,
+      "end": 22
+    }
+  ],
+  "ocr": [
+    {
+      "text": "FREE StreamBox device",
+      "start": 6,
+      "end": 14
+    },
+    {
+      "text": "Visit a store near you",
+      "start": 14,
+      "end": 22
+    }
+  ]
+}
